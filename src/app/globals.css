@@ -1,0 +1,105 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Meddon&display=swap');
+
+
+body{
+  margin: 0;
+  padding: 0;
+  background-color: black;
+}
+
+h1 {
+    font-family: fantasy;
+    font-weight: 400;
+    font-style: normal;
+}
+
+li{
+  font-family: '__nextjs-Geist Mono';
+    font-weight: 400;
+    font-style: normal;
+
+}
+
+p{
+  font-family: '__nextjs-Geist Mono';
+    font-weight: 600;
+    font-style: normal;
+
+
+}
+
+
+.card {
+    /* background: white; */
+    /* width: 280px; */
+    /* padding: 20px; */
+    /* border-radius: 16px; */
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.12);
+    transition: transform 0.4s ease;
+    transform-style: preserve-3d;
+    perspective: 800px;
+    will-change: transform;
+    text-align: center;
+    /* margin: 20px; */
+  }
+
+
+.card:hover {
+     transform: rotateX(10deg) rotateY(-10deg) scale(1.05);
+    box-shadow: 0 24px 40px rgba(0, 0, 0, 0.2);
+  }
+
+  h3{
+    font-family: '__nextjs-Geist Mono';
+    font-weight: 400;
+    font-style: normal;
+
+  }
+
+  input{
+    font-family: '__nextjs-Geist Mono';
+    font-weight: 600;
+    font-style: normal;
+
+  }
+
+
+  button {
+  transition: all 0.4s ease;
+  transform-style: preserve-3d;
+  perspective: 800px;
+  will-change: transform, background-color;
+  /* font-weight: bold; */
+  font-family: '__nextjs-Geist Mono';
+    font-weight: 600;
+    font-style: normal;
+
+}
+
+  button:hover {
+  transform: rotateX(0deg) rotateY(0deg) scale(1.05);
+  background-color: #fef3c7; /* amber-100 */
+  color: #000; /* Optional: invert text color */
+}
+
+
+.card2{
+   /* background: white; */
+    /* width: 280px; */
+    /* padding: 20px; */
+    /* border-radius: 16px; */
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.12);
+    transition: transform 0.4s ease;
+    transform-style: preserve-3d;
+    perspective: 800px;
+    will-change: transform;
+    text-align: center;
+    /* margin: 20px; */
+  
+}
+
+.card2:hover {
+     transform: rotateX(10deg) rotateY(-10deg) scale(1.05);
+    box-shadow: 0 24px 40px rgba(0, 0, 0, 0.2);
+  }
